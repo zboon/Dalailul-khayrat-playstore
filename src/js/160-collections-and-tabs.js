@@ -18,7 +18,7 @@ const MAWLID_COLLECTIONS = [
    so you can tell at a glance which build a given phone is actually running. */
 const APP_VERSION = '{{version}}';
 /* Where the home-page feedback button sends corrections. Change to your address. */
-const FEEDBACK_EMAIL = 'zayd.boon@gmail.com';
+const FEEDBACK_EMAIL = 'sacredtxts@gmail.com';
 
 /* A very small build stamp: 'v110' shows as 'v11.0' (dot before the last digit),
    so you can tell at a glance which build a phone is running. Hidden on the
